@@ -2,7 +2,7 @@
 A página contém informações para utilização do Editor de Emendas disponíveis em manuais e vídeos.
 
 ## Manuais
-Os endereços abaixo contém instruções para elaborar Emendas com o objetivo de:
+Os endereços abaixo contém páginas com instruções para elaborar Emendas com o objetivo de:
 
 * [Adicionar dispositivo](https://github.com/lexml/editor-emendas/wiki/Adicionar-dispositivo)
 * [Modificar dispositivo](https://github.com/lexml/editor-emendas/wiki/Modificar-dispositivo)
@@ -14,3 +14,12 @@ Os endereços abaixo contém instruções para elaborar Emendas com o objetivo d
 * [Adicionar dispositivo a partir de outro](https://github.com/lexml/editor-emendas/wiki/Adicionar-dispositivo-a-partir-de-outro)
 
 ## Vídeos
+Os endereços abaixo contém os vídeos com instruções para elaborar Emendas com o objetivo de:
+
+* [Adicionar dispositivo](https://www.youtube.com/watch?v=duIUatR7iLI)
+* [Adicionar artigo a partir do capítulo](https://www.youtube.com/watch?v=4vLVl1SI_B0)
+* [Adicionar dispositivo à norma vigente](https://www.youtube.com/watch?v=xYuatKWTzPg)
+* [Adicionar dispositivos subordinados](https://www.youtube.com/watch?v=Ko3ZVklKFhI)
+* [Adicionar dispositivos entre outros](https://www.youtube.com/watch?v=P4BK6LLaAbk)
+* [Modificar dispositivo](https://www.youtube.com/watch?v=34MtF677eLQ)
+* [Alterar dispositivo da norma vigente](https://www.youtube.com/watch?v=ZB3i8oaIFdk)
