@@ -26,6 +26,6 @@ Os endereços abaixo contém os vídeos com instruções para elaborar Emendas c
 * [Adicionar inciso de caput](https://www.youtube.com/watch?v=XywF7WhEBZw)
 * [Modificar dispositivo](https://www.youtube.com/watch?v=34MtF677eLQ)
 * [Alterar dispositivo da norma vigente](https://www.youtube.com/watch?v=ZB3i8oaIFdk)
-* [Remover dispositivo](https://www.youtube.com/watch?v=KatIqsCWit8)
+* [Remover dispositivo](https://www.youtube.com/watch?v=OBU2uEVOX0s)
 
 A playlist completa no Youtube está disponível no endereço https://www.youtube.com/watch?v=34MtF677eLQ&list=PL359nhvnb6z4xKIgmVr2GdFWOssLQ2-b2
