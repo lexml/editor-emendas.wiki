@@ -18,7 +18,7 @@ Clique [aqui](https://www.youtube.com/watch?v=0cYI2QLtYCM) para obter uma visão
 
 Os endereços abaixo contém os vídeos com instruções para elaborar Emendas com o objetivo de:
 
-* [Adicionar dispositivo](https://www.youtube.com/watch?v=duIUatR7iLI)
+* [Adicionar dispositivo](https://www.youtube.com/watch?v=N8LdGjc3UTs)
 * [Adicionar artigo a partir do capítulo](https://www.youtube.com/watch?v=4vLVl1SI_B0)
 * [Adicionar dispositivo à norma vigente](https://www.youtube.com/watch?v=xYuatKWTzPg)
 * [Adicionar dispositivos subordinados](https://www.youtube.com/watch?v=Ko3ZVklKFhI)
