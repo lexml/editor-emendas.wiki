@@ -24,7 +24,7 @@ Os endereços abaixo contém os vídeos com instruções para elaborar Emendas c
 * [Adicionar dispositivos subordinados](https://youtu.be/LXHlHaMvV-0)
 * [Adicionar dispositivos entre outros](https://youtu.be/KdAQ1oki8kI)
 * [Adicionar inciso de caput](https://youtu.be/vxTI0PO4le4)
-* [Modificar dispositivo](https://www.youtube.com/watch?v=34MtF677eLQ)
+* [Modificar dispositivo](https://youtu.be/S7pQXIhSdFo)
 * [Alterar dispositivo da norma vigente](https://www.youtube.com/watch?v=NOyXN08NG_M)
 * [Remover dispositivo](https://www.youtube.com/watch?v=OBU2uEVOX0s)
 
