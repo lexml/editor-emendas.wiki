@@ -20,7 +20,7 @@ Os endereços abaixo contém os vídeos com instruções para elaborar Emendas c
 
 * [Adicionar dispositivo](https://www.youtube.com/watch?v=N8LdGjc3UTs)
 * [Adicionar artigo a partir do capítulo](https://www.youtube.com/watch?v=4vLVl1SI_B0)
-* [Adicionar dispositivo à norma vigente](https://www.youtube.com/watch?v=xYuatKWTzPg)
+* [Adicionar dispositivo à norma vigente](https://youtu.be/M8KZ_3zr28c)
 * [Adicionar dispositivos subordinados](https://www.youtube.com/watch?v=Ko3ZVklKFhI)
 * [Adicionar dispositivos entre outros](https://www.youtube.com/watch?v=P4BK6LLaAbk)
 * [Adicionar inciso de caput](https://www.youtube.com/watch?v=XywF7WhEBZw)
