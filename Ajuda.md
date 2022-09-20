@@ -14,7 +14,7 @@ Os endereços abaixo contém páginas com instruções para elaborar Emendas com
 * [Adicionar dispositivo a partir de outro](https://github.com/lexml/editor-emendas/wiki/Adicionar-dispositivo-a-partir-de-outro)
 
 ## Vídeos
-Clique [aqui](https://www.youtube.com/watch?v=0cYI2QLtYCM) para obter uma visão do Editor de Emendas.
+Clique [aqui](https://youtu.be/mTlR7WCT2e0) para obter uma visão do Editor de Emendas.
 
 Os endereços abaixo contém os vídeos com instruções para elaborar Emendas com o objetivo de:
 
