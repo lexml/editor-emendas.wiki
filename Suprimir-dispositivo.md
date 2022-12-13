@@ -8,7 +8,7 @@ Na aba **Texto** da proposição a ser emendada, selecione o dispositivo que ser
 
 À esquerda do dispositivo selecionado, clique no menu e, em seguida, selecione a opção _Suprimir_.
 
-O texto do dispositivo suprimido é destacado com fonte vermelha é tachado (riscado), e o comando de Emenda é gerado automaticamente na Aba **Comando**.
+O texto do dispositivo suprimido é destacado com fonte vermelha e tachado (riscado), e o comando de Emenda é gerado automaticamente na Aba **Comando**.
 
 Quando o dispositivo possuir outros dispositivos subordinados (ex: artigo com parágrafos), é feita a supressão da hierarquia completa.
 
