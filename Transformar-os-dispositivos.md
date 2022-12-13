@@ -20,4 +20,4 @@ Há também um caso especial de transformação: quando se pretende omitir dispo
 ![Captura de tela de 2022-08-25 18-38-43](https://user-images.githubusercontent.com/1719064/186774071-2097cf3a-4fe5-43fd-8da0-cb7fc00d60a7.png)
 
 
-> O comando de Emenda é atualizado automaticamente na Aba **Comando**.
+> O texto do dispositivo da norma alterada é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
