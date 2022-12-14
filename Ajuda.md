@@ -13,7 +13,7 @@ Os endereços abaixo contém páginas com instruções para elaborar Emendas com
 * [Utilizar recursos de formatação e apoio](https://github.com/lexml/editor-emendas/wiki/Utilizar-recursos-de-formata%C3%A7%C3%A3o-e-apoio)
 * [Adicionar dispositivo a partir de outro](https://github.com/lexml/editor-emendas/wiki/Adicionar-dispositivo-a-partir-de-outro)
 * [Adicionar onde couber](https://github.com/lexml/editor-emendas/wiki/Adicionar-Emenda-onde-couber)
-* Salvar emenda
+* [Salvar emenda](https://github.com/lexml/editor-emendas/wiki/Salvar-Emenda)
 * Visualizar emenda
 
 ## Vídeos
