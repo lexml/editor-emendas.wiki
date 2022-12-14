@@ -4,4 +4,4 @@
 
 Ao longo da elaboração ou alteração da Emenda, no menu superior, identifique a opção _Visualizar_ e clique nele.
 
-Será exibida uma janela com a Emenda gerada em pdf. A partir desta janela, é possível visualizar seu conteúdo e fazer o download da Emenda.
+Será exibida uma janela com a Emenda gerada em pdf. A partir desta janela, é possível visualizar seu conteúdo e fazer seu download.
