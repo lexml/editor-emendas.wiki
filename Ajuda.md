@@ -14,7 +14,7 @@ Os endereços abaixo contém páginas com instruções para elaborar Emendas com
 * [Adicionar dispositivo a partir de outro](https://github.com/lexml/editor-emendas/wiki/Adicionar-dispositivo-a-partir-de-outro)
 * [Adicionar onde couber](https://github.com/lexml/editor-emendas/wiki/Adicionar-Emenda-onde-couber)
 * [Salvar emenda](https://github.com/lexml/editor-emendas/wiki/Salvar-Emenda)
-* Visualizar emenda
+* [Visualizar emenda](https://github.com/lexml/editor-emendas/wiki/Visualizar-Emenda)
 
 ## Vídeos
 Clique [aqui](https://youtu.be/mTlR7WCT2e0) para obter uma visão do Editor de Emendas.
