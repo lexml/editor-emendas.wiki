@@ -31,4 +31,4 @@ Os endereços abaixo contém os vídeos com instruções para elaborar Emendas c
 * [Alterar dispositivo da norma vigente](https://www.youtube.com/watch?v=NOyXN08NG_M)
 * [Remover dispositivo](https://www.youtube.com/watch?v=OBU2uEVOX0s)
 
-A playlist completa no Youtube está disponível no endereço https://www.youtube.com/watch?v=34MtF677eLQ&list=PL359nhvnb6z4xKIgmVr2GdFWOssLQ2-b2
+A playlist completa no Youtube está disponível no endereço https://www.youtube.com/playlist?list=PL359nhvnb6z4xKIgmVr2GdFWOssLQ2-b2
