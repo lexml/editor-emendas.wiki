@@ -2,7 +2,7 @@
 
 ## Saiba como salvar uma Emenda
 
-Após a elaboração ou alteração da Emenda, no menu superior, identifique a opção _Salvar_ e clique nele.
+Ao longo da elaboração ou alteração da Emenda, no menu superior, identifique a opção _Salvar_ e clique nele.
 
 Informe a localização em que o arquivo será salvo.
 
