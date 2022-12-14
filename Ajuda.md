@@ -12,6 +12,10 @@ Os endereços abaixo contém páginas com instruções para elaborar Emendas com
 * [Transformar os dispositivos](https://github.com/lexml/editor-emendas/wiki/Transformar-os-dispositivos)
 * [Utilizar recursos de formatação e apoio](https://github.com/lexml/editor-emendas/wiki/Utilizar-recursos-de-formata%C3%A7%C3%A3o-e-apoio)
 * [Adicionar dispositivo a partir de outro](https://github.com/lexml/editor-emendas/wiki/Adicionar-dispositivo-a-partir-de-outro)
+* Adicionar onde couber
+* Salvar emenda
+* Visualizar emenda
+* Salvar emenda
 
 ## Vídeos
 Clique [aqui](https://youtu.be/mTlR7WCT2e0) para obter uma visão do Editor de Emendas.
