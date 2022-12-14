@@ -11,3 +11,7 @@ Selecione a Medida Provisória que será elaborada a Emenda onde couber.
 No menu superior, identifique a opção Outros tipos e clique no _Onde couber_.
 
 Confirme a seleção clicano no botão _Continuar mesmo assim_.
+
+Pronto! A aba _Texto_ estará com o conteúdo em branco para que seja feita a inclusão dos dispositivos para elaboração da Emenda.
+
+O texto do dispositivo criado é destacado com fonte verde, e o comando de Emenda é gerado automaticamente na Aba **Comando**.
