@@ -15,7 +15,6 @@ Os endereços abaixo contém páginas com instruções para elaborar Emendas com
 * Adicionar onde couber
 * Salvar emenda
 * Visualizar emenda
-* Salvar emenda
 
 ## Vídeos
 Clique [aqui](https://youtu.be/mTlR7WCT2e0) para obter uma visão do Editor de Emendas.
